@@ -1,0 +1,109 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f2f2f2;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-card {
+    width: 320px;
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+.login-card h2 {
+    margin-bottom: 20px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+form > button {
+    background-color: #4b6cff;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.forgot {
+    display: block;
+    font-size: 13px;
+    color: #4b6cff;
+    text-decoration: none;
+    margin-bottom: 20px;
+}
+
+.divider {
+    position: relative;
+    margin: 15px 0;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+    height: 1px;
+    width: 40%;
+    background-color: #ccc;
+    position: absolute;
+    top: 50%;
+}
+
+.divider::before {
+    left: 0;
+}
+
+.divider::after {
+    right: 0;
+}
+
+.divider span {
+    background-color: #ffffff;
+    padding: 0 8px;
+    font-size: 13px;
+    color: #777;
+}
+
+.social-login button {
+    margin-bottom: 10px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.facebook {
+    background-color: #3b5998;
+    color: white;
+}
+
+.google {
+    background-color: #db4437;
+    color: white;
+}
+
+footer {
+    margin-top: 30px;
+    font-size: 13px;
+    color: #777;
+}
